@@ -1,4 +1,6 @@
 - [首页](Home)
+- **常见问题**
+  - [连接异常](Connection-Abnormal)
 - **技术文档**
   - [架构总览](Technical-Architecture)
   - [NAT穿透](NAT-Traversal)
