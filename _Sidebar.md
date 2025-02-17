@@ -5,6 +5,7 @@
   - [设备连接与管理](Device-Connection)
 - **常见问题**
   - [连接异常问题](Connection-Abnormal)
+  - [自助排除连接问题](Self-solve-connection)
   - [权限类问题](Permission)
   - [性能优化问题](Performance)
   - [移动端问题](MobileApp-Problem)
