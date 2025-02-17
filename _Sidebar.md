@@ -18,3 +18,6 @@
   - [更新日志](Update)
 - **开发者**
   - [API参考](API-Reference)
+- **反馈联系**
+  - [联系我们](Contact-Us)
+  - [社区论坛](Community)
