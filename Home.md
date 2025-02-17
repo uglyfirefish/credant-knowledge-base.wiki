@@ -91,7 +91,7 @@
 
 🔥 **限时优惠**：首年订阅6折，另赠50GB中继流量！
 
-👉 [**[点击下载CredAnt](https://credata.net/download)**](https://creddata.net/download)，开启极速互联体验！
+👉 [**[点击下载CredAnt](https://credata.net/download)**](https://credata.net/download)，开启极速互联体验！
 
 ---
 
