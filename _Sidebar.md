@@ -1,12 +1,20 @@
 - [首页](Home)
+- **使用方法**
+  - [下载与安装](Download-Installation)
+  - [创建与加入网络](Create-Join-Network)
+  - [设备连接与管理](Device-Connection)
 - **常见问题**
-  - [连接异常](Connection-Abnormal)
-- **技术文档**
-  - [架构总览](Technical-Architecture)
-  - [NAT穿透](NAT-Traversal)
-  - [安装指南](Installation-Guide)
+  - [连接异常问题](Connection-Abnormal)
+  - [权限类问题](Permission)
+  - [性能优化问题](Performance)
+  - [移动端特殊问题](Mobile）
 - **使用场景**
   - [远程办公](Remote-Office)
   - [游戏联机](Gaming-LAN)
+  - [家庭NAS云共享](Family-NAS)
+  - [IoT设备远程管理](IoT-Device)
+- **技术文档**
+  - [架构总览](Technical-Architecture)
+  - [更新日志](Update)
 - **开发者**
   - [API参考](API-Reference)
